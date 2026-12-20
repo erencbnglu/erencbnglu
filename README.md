@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="gorsel/giris-koyu.svg">
-  <img src="gorsel/giris-acik.svg" width="100%" alt="Eren Çobanoğlu, Full-Stack Yazılım Mühendisi. Çizim, bir ürünün beş katmanını üst üste gösterir: arayüz, iş kuralları, veri, test ve altyapı.">
+  <img src="gorsel/giris-acik.svg" width="100%" alt="Eren Çobanoğlu, Full-Stack Yazılım Mühendisi. Çizim, bir ürünün beş katmanını üst üste gösterir: frontend, backend, veri, test ve altyapı.">
 </picture></p>
 
 ### İhtiyaç analizinden canlı ortama kadar bütün süreci yürütüyorum.
