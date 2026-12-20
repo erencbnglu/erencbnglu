@@ -1,38 +1,66 @@
 <p><picture>
-  <source media="(max-width: 600px)" srcset="gorsel/kapak-tel.svg">
-  <img src="gorsel/kapak.svg" width="100%" alt="Eren Çobanoğlu, Full-Stack Yazılım Mühendisi. Bir ürünün bütün katmanlarını kuruyor, test ediyor ve canlı ortamda yönetiyorum. Katmanlar: Arayüz: sade, hızlı ve kolay kullanılır. İş kuralları: güvenli ve geliştirmeye açık. Veri: tutarlı, korunan ve yalıtılmış. Test: her sürümden önce sınanır. Altyapı: yedekli, izlenen ve yönetilen.">
+  <source media="(prefers-color-scheme: dark)" srcset="gorsel/giris-koyu.svg">
+  <img src="gorsel/giris-acik.svg" width="100%" alt="Eren Çobanoğlu, Full-Stack Yazılım Mühendisi. Çizim, bir ürünün beş katmanını üst üste gösterir: arayüz, iş kuralları, veri, test ve altyapı.">
 </picture></p>
 
-## Hakkımda
+### İhtiyaç analizinden canlı ortama kadar bütün süreci yürütüyorum.
 
-<p><picture>
-  <source media="(max-width: 600px)" srcset="gorsel/hakkimda-tel.svg">
-  <img src="gorsel/hakkimda.svg" width="100%" alt="İhtiyaç analizinden canlı ortama kadar bütün süreci yürüten bir full-stack yazılım mühendisiyim. E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim sistemleri bugün mağazalar ve markalar aktif olarak kullanıyor. Farklı sektörlerden işletmeler için kurumsal web siteleri ve yönetim panelleri geliştiriyorum. Yayından sonra sürümleri, sunucuları, güvenliği ve yedekleri de ben yönetiyorum. Bu yüzden kolay değiştirilebilen, testlerle korunan ve izlenen sistemler kuruyorum.">
-</picture></p>
+E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim sistemleri bugün mağazalar ve markalar aktif olarak kullanıyor. İşletmeler için kurumsal web siteleri ve yönetim panelleri de hazırlıyorum.
 
-## Uzmanlık Alanları
+## Uzmanlık
 
-<p><picture>
-  <source media="(max-width: 600px)" srcset="gorsel/uzmanlik-tel.svg">
-  <img src="gorsel/uzmanlik.svg" width="100%" alt="Backend ve API: Çok kiracılı SaaS mimarisi, REST ve GraphQL API'leri, OAuth 2.0 ve webhook entegrasyonları. Veri mimarisi: PostgreSQL veri modelleme, sorgu iyileştirme, eşzamanlılık kontrolü ve veri yalıtımı. Frontend: React ve Next.js ile yönetim panelleri, mobil uyumlu arayüzler ve gömülebilir bileşenler. Test ve güvenlik: Otomatik testler, yetkilendirme, şifreleme, istek sınırlama ve suistimal koruması. Altyapı ve işletim: Docker ile yayın, Linux sunucu yönetimi, şifreli yedekleme, geri yükleme provası ve izleme. Yapay zekâ: Vektör tabanlı anlamsal arama, Türkçe sohbet asistanları ve PyTorch ile model eğitimi.">
-</picture></p>
-
-## Teknik Yetkinlikler
-
-<p><picture>
-  <source media="(max-width: 600px)" srcset="gorsel/yetkinlik-tel.svg">
-  <img src="gorsel/yetkinlik.svg" width="100%" alt="Diller: TypeScript, JavaScript, Python, SQL, C++. Backend: Node.js, Django, FastAPI, GraphQL, Prisma. Frontend: React, Next.js, Tailwind CSS, HTML, CSS. Veri: PostgreSQL, pgvector, SQLite, Cloudflare D1. Altyapı: Docker, Linux, Nginx, Cloudflare, Coolify. Yapay zekâ: PyTorch, Rasa, Gemini API. Araçlar: Git, GitHub, ESLint, Claude Code, Cursor.">
-</picture></p>
-
-## Deneyim ve Eğitim
-
-**Full-Stack Yazılım Geliştirici** · Serbest · 2026 – Günümüz<br>
-E-ticaret için iki SaaS ürünü geliştirdim ve yayına aldım. İşletmelere özel web uygulamaları ve yönetim panelleri geliştiriyorum.
-
-**Yazılım Geliştirme Stajyeri** · TCDD Teknik · 2025<br>
-Saha ekiplerinin raporlama sürecini analiz ettim. Formdan resmi belgeye kadar bütün akışı dijitalleştiren web sistemini geliştirdim ve kurum yönetimine sundum.
-
-**Yazılım Mühendisliği, Lisans** · Beykoz Üniversitesi · 2021 – 2025<br>
-Dekanlık Onur Belgesi. Bitirme projemde üniversite süreçleri için Türkçe sohbet asistanı geliştirdim.
-
-Bir ürün fikrini, teknik bir konuyu veya birlikte çalışmayı konuşmak için bana [LinkedIn](https://linkedin.com/in/erencbnglu) üzerinden ulaşabilirsiniz.
+<table>
+  <tr>
+    <td width="150"><b>Diller</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/typescript-koyu.svg"><img src="gorsel/logo/typescript.svg" height="26" align="absmiddle" alt="TypeScript"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/javascript-koyu.svg"><img src="gorsel/logo/javascript.svg" height="26" align="absmiddle" alt="JavaScript"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/python-koyu.svg"><img src="gorsel/logo/python.svg" height="26" align="absmiddle" alt="Python"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/sql-koyu.svg"><img src="gorsel/logo/sql.svg" height="26" align="absmiddle" alt="SQL"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/cplusplus-koyu.svg"><img src="gorsel/logo/cplusplus.svg" height="26" align="absmiddle" alt="C++"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Frontend</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/react-koyu.svg"><img src="gorsel/logo/react.svg" height="26" align="absmiddle" alt="React"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/nextdotjs-koyu.svg"><img src="gorsel/logo/nextdotjs.svg" height="26" align="absmiddle" alt="Next.js"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/tailwindcss-koyu.svg"><img src="gorsel/logo/tailwindcss.svg" height="26" align="absmiddle" alt="Tailwind CSS"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Backend</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/nodedotjs-koyu.svg"><img src="gorsel/logo/nodedotjs.svg" height="26" align="absmiddle" alt="Node.js"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/django-koyu.svg"><img src="gorsel/logo/django.svg" height="26" align="absmiddle" alt="Django"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/fastapi-koyu.svg"><img src="gorsel/logo/fastapi.svg" height="26" align="absmiddle" alt="FastAPI"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/graphql-koyu.svg"><img src="gorsel/logo/graphql.svg" height="26" align="absmiddle" alt="GraphQL"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Veri</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/postgresql-koyu.svg"><img src="gorsel/logo/postgresql.svg" height="26" align="absmiddle" alt="PostgreSQL + pgvector"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/prisma-koyu.svg"><img src="gorsel/logo/prisma.svg" height="26" align="absmiddle" alt="Prisma"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/sqlite-koyu.svg"><img src="gorsel/logo/sqlite.svg" height="26" align="absmiddle" alt="SQLite"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Altyapı</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/docker-koyu.svg"><img src="gorsel/logo/docker.svg" height="26" align="absmiddle" alt="Docker"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/linux-koyu.svg"><img src="gorsel/logo/linux.svg" height="26" align="absmiddle" alt="Linux"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/nginx-koyu.svg"><img src="gorsel/logo/nginx.svg" height="26" align="absmiddle" alt="Nginx"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/cloudflare-koyu.svg"><img src="gorsel/logo/cloudflare.svg" height="26" align="absmiddle" alt="Cloudflare"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/coolify-koyu.svg"><img src="gorsel/logo/coolify.svg" height="26" align="absmiddle" alt="Coolify"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Yapay zekâ</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/pytorch-koyu.svg"><img src="gorsel/logo/pytorch.svg" height="26" align="absmiddle" alt="PyTorch"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/rasa-koyu.svg"><img src="gorsel/logo/rasa.svg" height="26" align="absmiddle" alt="Rasa"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/googlegemini-koyu.svg"><img src="gorsel/logo/googlegemini.svg" height="26" align="absmiddle" alt="Gemini API"></picture>
+    </td>
+  </tr>
+</table>
