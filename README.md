@@ -5,9 +5,10 @@
 
 ## Hakkımda
 
-Yazılımı uçtan uca ele alan bir full-stack mühendisiyim. İhtiyacı analiz eder, mimariyi ve veri modelini kurar, API'leri ve arayüzü geliştirir, ürünü testleriyle birlikte canlı ortama taşırım.
-
-Tek geliştirici olarak hayata geçirdiğim iki SaaS ürünü bugün canlı ortamda. Yeni sürümlerini, sunucularını, güvenliğini ve yedeklerini de ben yönetiyorum. Bu yüzden bir sistemi tasarlarken yayından sonrasını da hesaba katarım: kolay değiştirilebilen bir yapı, kritik kuralları koruyan testler ve sorunları erken gösteren bir izleme düzeni.
+<p><picture>
+  <source media="(max-width: 600px)" srcset="gorsel/hakkimda-tel.svg">
+  <img src="gorsel/hakkimda.svg" width="100%" alt="İhtiyaç analizinden canlı ortama kadar bütün süreci yürüten bir full-stack yazılım mühendisiyim. E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim sistemleri bugün mağazalar ve markalar aktif olarak kullanıyor. Farklı sektörlerden işletmeler için kurumsal web siteleri ve yönetim panelleri geliştiriyorum. Yayından sonra sürümleri, sunucuları, güvenliği ve yedekleri de ben yönetiyorum. Bu yüzden kolay değiştirilebilen, testlerle korunan ve izlenen sistemler kuruyorum.">
+</picture></p>
 
 ## Uzmanlık Alanları
 
