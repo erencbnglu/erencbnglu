@@ -1,17 +1,22 @@
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="gorsel/giris-koyu.svg">
-  <img src="gorsel/giris-acik.svg" width="100%" alt="Eren Çobanoğlu, Full-Stack Yazılım Mühendisi. Çizim, bir ürünün beş katmanını üst üste gösterir: frontend, backend, veri, test ve altyapı.">
+  <img src="gorsel/giris-acik.svg" width="100%" alt="Eren Çobanoğlu, Full-Stack Yazılım Mühendisi. Çizim, bir ürünün beş katmanını üst üste gösterir: frontend, backend, database, testing ve infrastructure.">
 </picture></p>
 
-### İhtiyaç analizinden canlı ortama kadar bütün süreci yürütüyorum.
+### Uçtan uca ürün geliştiren bir full-stack yazılım mühendisiyim.
 
-E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim sistemleri bugün mağazalar ve markalar aktif olarak kullanıyor. İşletmeler için kurumsal web siteleri ve yönetim panelleri de hazırlıyorum.
+İhtiyaç analizinden mimariye, geliştirmeden canlı ortamın yönetimine kadar bütün süreci üstleniyorum.
+
+- **SaaS ürünleri:** E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Bu sistemleri bugün mağazalar ve markalar aktif olarak kullanıyor.
+- **Kurumsal projeler:** Farklı sektörlerden işletmeler için kurumsal web siteleri ve yönetim panelleri geliştiriyorum.
+- **Yapay zekâ:** Belgelerde anlamsal arama yapan bir RAG motoru ve Türkçe bir üniversite asistanı geliştirdim.
+- **Canlı ortam:** Sürüm, sunucu, güvenlik ve yedekleme süreçlerini yönetiyor; sistemleri testler, izleme ve şifreli yedeklerle koruyorum.
 
 ## Uzmanlık
 
 <table>
   <tr>
-    <td width="150"><b>Diller</b></td>
+    <td width="150"><b>Languages</b></td>
     <td width="696">
       <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/typescript-koyu.svg"><img src="gorsel/logo/typescript.svg" height="26" align="absmiddle" alt="TypeScript"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/javascript-koyu.svg"><img src="gorsel/logo/javascript.svg" height="26" align="absmiddle" alt="JavaScript"></picture>
@@ -38,7 +43,7 @@ E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim si
     </td>
   </tr>
   <tr>
-    <td width="150"><b>Veri</b></td>
+    <td width="150"><b>Database</b></td>
     <td width="696">
       <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/postgresql-koyu.svg"><img src="gorsel/logo/postgresql.svg" height="26" align="absmiddle" alt="PostgreSQL + pgvector"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/prisma-koyu.svg"><img src="gorsel/logo/prisma.svg" height="26" align="absmiddle" alt="Prisma"></picture>
@@ -46,7 +51,7 @@ E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim si
     </td>
   </tr>
   <tr>
-    <td width="150"><b>Altyapı</b></td>
+    <td width="150"><b>Infrastructure</b></td>
     <td width="696">
       <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/docker-koyu.svg"><img src="gorsel/logo/docker.svg" height="26" align="absmiddle" alt="Docker"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/linux-koyu.svg"><img src="gorsel/logo/linux.svg" height="26" align="absmiddle" alt="Linux"></picture>
@@ -56,7 +61,7 @@ E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim si
     </td>
   </tr>
   <tr>
-    <td width="150"><b>Yapay zekâ</b></td>
+    <td width="150"><b>AI / ML</b></td>
     <td width="696">
       <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/pytorch-koyu.svg"><img src="gorsel/logo/pytorch.svg" height="26" align="absmiddle" alt="PyTorch"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/rasa-koyu.svg"><img src="gorsel/logo/rasa.svg" height="26" align="absmiddle" alt="Rasa"></picture>
