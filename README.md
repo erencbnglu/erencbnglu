@@ -34,6 +34,4 @@ Saha ekiplerinin raporlama sürecini analiz ettim. Formdan resmi belgeye kadar b
 **Yazılım Mühendisliği, Lisans** · Beykoz Üniversitesi · 2021 – 2025<br>
 Dekanlık Onur Belgesi. Bitirme projemde üniversite süreçleri için Türkçe sohbet asistanı geliştirdim.
 
-## İletişim
-
 Bir ürün fikrini, teknik bir konuyu veya birlikte çalışmayı konuşmak için bana [LinkedIn](https://linkedin.com/in/erencbnglu) üzerinden ulaşabilirsiniz.
