@@ -3,14 +3,11 @@
   <img src="gorsel/giris-acik.svg" width="100%" alt="Eren Çobanoğlu, Full-Stack Yazılım Mühendisi. Çizim, bir ürünün beş katmanını üst üste gösterir: frontend, backend ve API'ler, veri ve yapay zekâ, test ve güvenlik, DevOps ve bulut.">
 </picture></p>
 
-### Uçtan uca ürün geliştiren bir full-stack yazılım mühendisiyim.
+### Fikirden canlı ortama, ürünü uçtan uca geliştiren bir full-stack yazılım mühendisiyim.
 
-İhtiyaç analizinden mimariye, geliştirmeden canlı ortamın yönetimine kadar bütün süreci üstleniyorum.
+Geliştirdiğim iki e-ticaret SaaS ürünü canlıda ve bugün mağazalar ve markalar tarafından aktif olarak kullanılıyor. Farklı sektörlerden işletmeler için de kurumsal web uygulamaları geliştiriyorum.
 
-- **SaaS ürünleri:** E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Bu sistemleri bugün mağazalar ve markalar aktif olarak kullanıyor.
-- **Kurumsal projeler:** Farklı sektörlerden işletmeler için kurumsal web siteleri ve yönetim panelleri geliştiriyorum.
-- **Yapay zekâ:** Belgelerde anlamsal arama yapan bir RAG motoru ve Türkçe bir üniversite asistanı geliştirdim.
-- **Canlı ortam:** Sürüm, sunucu, güvenlik ve yedekleme süreçlerini yönetiyor; sistemleri testler, izleme ve şifreli yedeklerle koruyorum.
+Mimariden arayüze, yapay zekâ entegrasyonlarından altyapıya kadar her katmanı kendim kuruyorum. Yayından sonra da sistemlerin güvenli, izlenen ve sürdürülebilir şekilde çalışmasını sağlıyorum.
 
 ## Uzmanlık
 
