@@ -5,52 +5,62 @@
 
 ### İhtiyaç analizinden canlı ortama kadar bütün süreci yürütüyorum.
 
-E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim sistemleri bugün mağazalar ve markalar aktif olarak kullanıyor. Farklı sektörlerden işletmeler için kurumsal web siteleri ve yönetim panelleri geliştiriyorum.
-
-Yayından sonra sürümleri, sunucuları, güvenliği ve yedekleri de ben yönetiyorum. Bu yüzden kolay değiştirilebilen, testlerle korunan ve izlenen sistemler kuruyorum.
+E-ticaret için iki SaaS ürünü geliştirip yayına aldım. Geliştirdiğim sistemleri bugün mağazalar ve markalar aktif olarak kullanıyor. İşletmeler için kurumsal web siteleri ve yönetim panelleri de hazırlıyorum.
 
 ## Uzmanlık
 
 <table>
   <tr>
-    <td width="170" valign="top"><b>Arayüz</b></td>
-    <td width="676">Yönetim panelleri, mobil uyumlu arayüzler ve gömülebilir bileşenler<br><code>React</code> <code>Next.js</code> <code>Tailwind&nbsp;CSS</code></td>
+    <td width="150"><b>Diller</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/typescript-koyu.svg"><img src="gorsel/logo/typescript.svg" height="26" align="absmiddle" alt="TypeScript"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/javascript-koyu.svg"><img src="gorsel/logo/javascript.svg" height="26" align="absmiddle" alt="JavaScript"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/python-koyu.svg"><img src="gorsel/logo/python.svg" height="26" align="absmiddle" alt="Python"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/sql-koyu.svg"><img src="gorsel/logo/sql.svg" height="26" align="absmiddle" alt="SQL"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/cplusplus-koyu.svg"><img src="gorsel/logo/cplusplus.svg" height="26" align="absmiddle" alt="C++"></picture>
+    </td>
   </tr>
   <tr>
-    <td width="170" valign="top"><b>İş kuralları</b></td>
-    <td width="676">Çok kiracılı SaaS mimarisi, API'ler, OAuth 2.0 ve webhook entegrasyonları<br><code>Node.js</code> <code>Django</code> <code>FastAPI</code> <code>GraphQL</code></td>
+    <td width="150"><b>Frontend</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/react-koyu.svg"><img src="gorsel/logo/react.svg" height="26" align="absmiddle" alt="React"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/nextdotjs-koyu.svg"><img src="gorsel/logo/nextdotjs.svg" height="26" align="absmiddle" alt="Next.js"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/tailwindcss-koyu.svg"><img src="gorsel/logo/tailwindcss.svg" height="26" align="absmiddle" alt="Tailwind CSS"></picture>
+    </td>
   </tr>
   <tr>
-    <td width="170" valign="top"><b>Veri</b></td>
-    <td width="676">Veri modelleme, sorgu iyileştirme, eşzamanlılık kontrolü ve veri yalıtımı<br><code>PostgreSQL</code> <code>Prisma</code> <code>pgvector</code> <code>SQLite</code></td>
+    <td width="150"><b>Backend</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/nodedotjs-koyu.svg"><img src="gorsel/logo/nodedotjs.svg" height="26" align="absmiddle" alt="Node.js"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/django-koyu.svg"><img src="gorsel/logo/django.svg" height="26" align="absmiddle" alt="Django"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/fastapi-koyu.svg"><img src="gorsel/logo/fastapi.svg" height="26" align="absmiddle" alt="FastAPI"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/graphql-koyu.svg"><img src="gorsel/logo/graphql.svg" height="26" align="absmiddle" alt="GraphQL"></picture>
+    </td>
   </tr>
   <tr>
-    <td width="170" valign="top"><b>Test ve güvenlik</b></td>
-    <td width="676">Otomatik testler, yetkilendirme, şifreleme, istek sınırlama ve suistimal koruması</td>
+    <td width="150"><b>Veri</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/postgresql-koyu.svg"><img src="gorsel/logo/postgresql.svg" height="26" align="absmiddle" alt="PostgreSQL + pgvector"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/prisma-koyu.svg"><img src="gorsel/logo/prisma.svg" height="26" align="absmiddle" alt="Prisma"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/sqlite-koyu.svg"><img src="gorsel/logo/sqlite.svg" height="26" align="absmiddle" alt="SQLite"></picture>
+    </td>
   </tr>
   <tr>
-    <td width="170" valign="top"><b>Altyapı</b></td>
-    <td width="676">Sunucu yönetimi, şifreli yedekleme, geri yükleme provası ve izleme<br><code>Docker</code> <code>Linux</code> <code>Nginx</code> <code>Cloudflare</code> <code>Coolify</code></td>
+    <td width="150"><b>Altyapı</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/docker-koyu.svg"><img src="gorsel/logo/docker.svg" height="26" align="absmiddle" alt="Docker"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/linux-koyu.svg"><img src="gorsel/logo/linux.svg" height="26" align="absmiddle" alt="Linux"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/nginx-koyu.svg"><img src="gorsel/logo/nginx.svg" height="26" align="absmiddle" alt="Nginx"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/cloudflare-koyu.svg"><img src="gorsel/logo/cloudflare.svg" height="26" align="absmiddle" alt="Cloudflare"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/coolify-koyu.svg"><img src="gorsel/logo/coolify.svg" height="26" align="absmiddle" alt="Coolify"></picture>
+    </td>
   </tr>
   <tr>
-    <td width="170" valign="top"><b>Yapay zekâ</b></td>
-    <td width="676">Anlamsal arama, Türkçe sohbet asistanları ve model eğitimi<br><code>PyTorch</code> <code>Rasa</code> <code>Gemini&nbsp;API</code></td>
-  </tr>
-  <tr>
-    <td width="170" valign="top"><b>Diller</b></td>
-    <td width="676"><code>TypeScript</code> <code>JavaScript</code> <code>Python</code> <code>SQL</code> <code>C++</code></td>
+    <td width="150"><b>Yapay zekâ</b></td>
+    <td width="696">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/pytorch-koyu.svg"><img src="gorsel/logo/pytorch.svg" height="26" align="absmiddle" alt="PyTorch"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/rasa-koyu.svg"><img src="gorsel/logo/rasa.svg" height="26" align="absmiddle" alt="Rasa"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/logo/googlegemini-koyu.svg"><img src="gorsel/logo/googlegemini.svg" height="26" align="absmiddle" alt="Gemini API"></picture>
+    </td>
   </tr>
 </table>
-
-## Deneyim ve Eğitim
-
-**Full-Stack Yazılım Geliştirici** · Serbest · 2026 – Günümüz<br>
-Kendi SaaS ürünlerimi geliştirip işletiyor, işletmelere özel web uygulamaları ve yönetim panelleri hazırlıyorum.
-
-**Yazılım Geliştirme Stajyeri** · TCDD Teknik · 2025<br>
-Saha ekiplerinin raporlama sürecini analiz ettim. Formdan resmi belgeye kadar bütün akışı dijitalleştiren web sistemini geliştirdim ve kurum yönetimine sundum.
-
-**Yazılım Mühendisliği, Lisans** · Beykoz Üniversitesi · 2021 – 2025<br>
-Dekanlık Onur Belgesi. Bitirme projemde üniversite süreçleri için Türkçe sohbet asistanı geliştirdim.
-
-Bir ürün fikrini, teknik bir konuyu veya birlikte çalışmayı konuşmak için bana [LinkedIn](https://linkedin.com/in/erencbnglu) üzerinden ulaşabilirsiniz.
