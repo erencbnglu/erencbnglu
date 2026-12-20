@@ -36,4 +36,4 @@ Dekanlık Onur Belgesi. Bitirme projemde üniversite süreçleri için Türkçe 
 
 ## İletişim
 
-Full-stack ve backend pozisyonları için [LinkedIn](https://linkedin.com/in/erencbnglu) üzerinden bana ulaşabilirsiniz. Projelerimin ayrıntıları aşağıda sabitlenen depolarda yer alıyor.
+Bir ürün fikrini, teknik bir konuyu veya birlikte çalışmayı konuşmak için bana [LinkedIn](https://linkedin.com/in/erencbnglu) üzerinden ulaşabilirsiniz.
